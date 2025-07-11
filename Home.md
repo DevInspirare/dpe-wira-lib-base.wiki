@@ -8,3 +8,4 @@
 - Error handling and standardize service response
 - Add security module, roles, access denegate, etc.
 - Add OWASP guidelines
+- Header Propagation
