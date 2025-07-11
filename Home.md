@@ -9,3 +9,4 @@
 - Add security module, roles, access denegate, etc.
 - Add OWASP guidelines
 - Header Propagation
+- Data Encryption between services
