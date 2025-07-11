@@ -6,3 +6,5 @@
 - Add exceptions controller when client APIs
 - Focus contract first based in Open Api
 - Error handling and standardize service response
+- Add security module, roles, access denegate, etc.
+- Add OWASP guidelines
